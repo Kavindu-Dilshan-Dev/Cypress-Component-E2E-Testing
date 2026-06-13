@@ -1,0 +1,108 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color: #213547;
+  background-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.app h1 {
+  font-size: 1.6rem;
+}
+
+.app section {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+
+.app section h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: #334155;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  padding: 0.5em 1em;
+  font-size: 0.95em;
+  font-weight: 500;
+  background-color: #1a1a1a;
+  color: white;
+  transition: border-color 0.2s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #475569;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+}
+
+input {
+  padding: 0.5em 0.75em;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95em;
+  margin-right: 0.5rem;
+}
+
+.counter span {
+  display: inline-block;
+  min-width: 2rem;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0 0.5rem;
+}
+
+.counter button {
+  width: 2.2rem;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.9rem;
+}
+
+.todo-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.todo-list li .todo-remove {
+  background: transparent;
+  color: #dc2626;
+  border: none;
+  font-size: 1.2rem;
+}

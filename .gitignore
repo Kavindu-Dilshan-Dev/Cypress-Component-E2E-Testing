@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+# Cypress
+cypress/reports/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Logs
+npm-debug.log*
+*.log
